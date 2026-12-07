@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use or reference the DICE framework, please cite it as below."
+title: "DICE: Data-Integrated Campaign Engagement Framework"
+abstract: "DICE (Data-Integrated Campaign Engagement) is a framework for AI-driven customer engagement in telecom that connects fragmented customer data to campaign decisions and measurable business outcomes."
+type: software
+authors:
+  - family-names: Soni
+    given-names: Hemant
+version: 1.0.0
+date-released: 2026-12-07
+url: "https://hemantsoni2015.github.io/DICE-Framework/"
+repository-code: "https://github.com/hemantsoni2015/DICE-Framework"
+license: Apache-2.0
+keywords:
+  - DICE framework
+  - Data-Integrated Campaign Engagement
+  - telecom AI
+  - customer experience
+  - campaign management
+  - AI decisioning
+preferred-citation:
+  type: conference-paper
+  title: "Cognitive Campaigns in Telecom: Intelligent Interactions via Data Integrated Campaign Engagement Framework for AI-Driven Customer Experience"
+  authors:
+    - family-names: Soni
+      given-names: Hemant
+  collection-title: "International Conference on Emerging Trends in Computing and Communication (ETCOM 2025)"
+  publisher:
+    name: IEEE
+  url: "https://ieeexplore.ieee.org/document/11436772"
