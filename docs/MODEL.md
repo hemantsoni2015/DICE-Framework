@@ -1,5 +1,6 @@
 ---
-title: "DICE Framework Mathematical Model"
+title: "DICE Framework Mathematical Model: Equations and DICE Operator"
+description: "The equations of the DICE (Data-Integrated Campaign Engagement) framework by Hemant Soni: engagement score, response rate, churn-regularized learning, campaign objective and the DICE Operator, mapped to Python code."
 ---
 
 # DICE Framework: Mathematical Model
