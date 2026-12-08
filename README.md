@@ -27,8 +27,10 @@
 | Oct 2025 | Presented at ICETIMER 2025 |
 | Nov 2025 | Presented at ETCOM 2025 and published in IEEE Xplore |
 | Dec 2025 | Patent application filed in India (published January 2026) |
+| Apr 2026 | Companion framework AI-EA-VRF presented at the ASI Conference 2026, Kennesaw State University |
 | Jun 2026 | Utility model filed and granted in Germany |
 | Jul 2026 | Forbes Technology Council article: "From Campaign Data to Customer Intelligence" |
+| Dec 2026 | Companion framework G.C.A.T. published in Forbes Technology Council |
 | Dec 2026 | Open-source reference implementation released |
 
 ![DICE Framework: Data-Integrated Campaign Engagement, transforming telecom customer experience through AI-driven intelligence](dice-framework.jpg)
@@ -164,6 +166,25 @@ Across industries, customer engagement breaks down for the same reason: data, de
 - **From unstable models to predictable behavior.** The DICE Operator's convergence condition keeps recommendations stable as market conditions shift.
 - **From one industry to many.** The same four pillars and the same loop apply in telecommunications, broadband, consumer technology, enterprise software and AI platforms.
 
+## The Future of DICE: Governed, Value-Proven Autonomy
+
+DICE answers what an enterprise should do for each customer. Two companion frameworks by Hemant Soni extend it in both directions: **G.C.A.T.** governs whether AI agents may act on DICE decisions on their own, and **AI-EA-VRF** connects those decisions to enterprise strategy and to the value they actually realize. Together they form one path from strategy to each accountable, autonomous customer action.
+
+![The future of DICE: AI-EA-VRF sets strategic objectives and measures realized value, DICE decides what to offer, to whom and when, and G.C.A.T. governs whether AI agents may act on those decisions on their own](images/dice-future-stack.svg)
+
+| Layer | Framework | Question it answers | Components |
+|---|---|---|---|
+| Enterprise value | AI-EA-VRF (AI-Driven Enterprise Architecture and Value Realization Framework) | Which AI investments fit strategy, and what value did they realize? | Strategic Alignment Engine, AI Decision Intelligence Module, Architecture Governance Layer, Value Realization Dashboard |
+| Engagement decisions | DICE (Data-Integrated Campaign Engagement) | What should we offer, to whom, and when? | Customer Intelligence, Competitive Intelligence, Market Signals, Augmented Criteria |
+| Autonomy control | G.C.A.T. (Governance, Control, Auditability, Trust) | May an AI agent act on this decision on its own? | Governance, Control, Auditability, Trust |
+
+### Roadmap
+
+1. **DICE today: one decisioning loop.** Integration, decisioning, execution and measurement run as one cycle across five industries.
+2. **DICE with G.C.A.T.: agentic execution.** As AI agents move from recommending offers to executing them, G.C.A.T. gives each agent an explicit mandate, checks every action before it reaches customers or networks, records it in a tamper-evident audit trail, and widens autonomy only as audited outcomes justify.
+3. **DICE with AI-EA-VRF: value realization.** Engagement outcomes feed the Value Realization Dashboard, which compares the value projected when an AI investment was approved with the value it actually delivered, and routes gaps back to strategic alignment.
+4. **The combined loop.** Strategy sets targets, DICE decides, G.C.A.T. governs execution, and audited outcomes prove value and refine the next cycle.
+
 ## Mathematical Model
 
 DICE formulates customer interaction as a multi-objective optimization that maximizes engagement while minimizing churn and cost. The core equations, as published in the IEEE paper below:
@@ -242,6 +263,11 @@ DICE decides what to offer, to whom and when. G.C.A.T. (Governance, Control, Aud
 - Soni, H. "The DICE Framework: Data-Integrated Campaign Engagement Architecture for Order-to-Cash Optimization." *International Journal of Advanced Research in Computer Science (IJARCS)*, Vol. 16, Issue 5, 2025. [DOI 10.26483/ijarcs.v16i5.7332](https://doi.org/10.26483/ijarcs.v16i5.7332)
 - Soni, H. "From Campaign Data to Customer Intelligence." *Forbes Technology Council*, July 16, 2026. [Forbes](https://www.forbes.com/councils/forbestechcouncil/2026/07/16/from-campaign-data-to-customer-intelligence/)
 - Soni, H. Keynote: "Cognitive Campaigns in Telecom: Intelligent Interactions via Data Integrated Campaign Engagement Framework (DICE) for AI-Driven Customer Experience." *2nd International Conference on Sustainable Computing and Intelligent Systems (SCIS 2025)*, Soft Computing Research Society. [SCRS](https://scrs.in/conference/scis2025/speaker/talk/1886)
+
+### Related Frameworks by Hemant Soni
+
+- Soni, H. "AI-Driven Enterprise Architecture and Value Realization Framework." *Artificial Super Intelligence (ASI) Conference 2026*, Kennesaw State University. [DigitalCommons](https://digitalcommons.kennesaw.edu/asi/2026/proceedings/16)
+- Soni, H. "Telecom Needs An Audit Trail Before Handing Its Networks To AI Agents." *Forbes Technology Council*, December 3, 2026. Introduces the G.C.A.T. framework.
 
 ## Intellectual Property
 
