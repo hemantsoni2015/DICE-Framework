@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">The future of DICE: three frameworks by Hemant Soni working as one stack</title>
+<desc id="d">AI-EA-VRF sets strategic objectives and measures realized value; DICE decides what to offer, to whom and when; G.C.A.T. governs whether AI agents may act on those decisions on their own. Audited outcomes flow back up to refine decisions and prove value.</desc>
+<defs><marker id="dn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker><marker id="up" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0D9488"/></marker></defs>
+<rect width="1200" height="700" fill="#FFFFFF"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#0F172A">The future of DICE: governed, value-proven autonomy</text>
+<text x="40" y="82" font-size="16" fill="#475569">Three frameworks by Hemant Soni work as one stack, from enterprise strategy to each autonomous customer action.</text>
+<rect x="200" y="120" width="800" height="150" rx="14" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2"/>
+<text x="228" y="162" font-size="24" font-weight="800" fill="#4C1D95">AI-EA-VRF</text>
+<text x="385" y="162" font-size="14" font-weight="700" letter-spacing="1.2" fill="#7C3AED">ENTERPRISE VALUE LAYER</text>
+<text x="228" y="192" font-size="16" fill="#4C1D95">Which AI investments fit strategy, and what value did they realize?</text>
+<rect x="228.0" y="214" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.3"/>
+<text x="316.5" y="237" font-size="13.5" font-weight="600" fill="#4C1D95" text-anchor="middle">Strategic Alignment</text>
+<rect x="417.0" y="214" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.3"/>
+<text x="505.5" y="237" font-size="13.5" font-weight="600" fill="#4C1D95" text-anchor="middle">Decision Intelligence</text>
+<rect x="606.0" y="214" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.3"/>
+<text x="694.5" y="237" font-size="13.5" font-weight="600" fill="#4C1D95" text-anchor="middle">Architecture Governance</text>
+<rect x="795.0" y="214" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.3"/>
+<text x="883.5" y="237" font-size="13.5" font-weight="600" fill="#4C1D95" text-anchor="middle">Value Realization</text>
+<rect x="200" y="310" width="800" height="150" rx="14" fill="#EEF2FF" stroke="#4338CA" stroke-width="2"/>
+<text x="228" y="352" font-size="24" font-weight="800" fill="#1E1B4B">DICE</text>
+<text x="310" y="352" font-size="14" font-weight="700" letter-spacing="1.2" fill="#4338CA">ENGAGEMENT DECISION LAYER</text>
+<text x="228" y="382" font-size="16" fill="#1E1B4B">What should we offer, to whom, and when?</text>
+<rect x="228.0" y="404" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.3"/>
+<text x="316.5" y="427" font-size="13.5" font-weight="600" fill="#1E1B4B" text-anchor="middle">Customer Intelligence</text>
+<rect x="417.0" y="404" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.3"/>
+<text x="505.5" y="427" font-size="13.5" font-weight="600" fill="#1E1B4B" text-anchor="middle">Competitive Intelligence</text>
+<rect x="606.0" y="404" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.3"/>
+<text x="694.5" y="427" font-size="13.5" font-weight="600" fill="#1E1B4B" text-anchor="middle">Market Signals</text>
+<rect x="795.0" y="404" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.3"/>
+<text x="883.5" y="427" font-size="13.5" font-weight="600" fill="#1E1B4B" text-anchor="middle">Augmented Criteria</text>
+<rect x="200" y="500" width="800" height="150" rx="14" fill="#F0FDFA" stroke="#0F766E" stroke-width="2"/>
+<text x="228" y="542" font-size="24" font-weight="800" fill="#134E4A">G.C.A.T.</text>
+<text x="370" y="542" font-size="14" font-weight="700" letter-spacing="1.2" fill="#0F766E">AUTONOMY CONTROL LAYER</text>
+<text x="228" y="572" font-size="16" fill="#134E4A">May an AI agent act on this decision on its own?</text>
+<rect x="228.0" y="594" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/>
+<text x="316.5" y="617" font-size="13.5" font-weight="600" fill="#134E4A" text-anchor="middle">Governance</text>
+<rect x="417.0" y="594" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/>
+<text x="505.5" y="617" font-size="13.5" font-weight="600" fill="#134E4A" text-anchor="middle">Control</text>
+<rect x="606.0" y="594" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/>
+<text x="694.5" y="617" font-size="13.5" font-weight="600" fill="#134E4A" text-anchor="middle">Auditability</text>
+<rect x="795.0" y="594" width="177.0" height="36" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.3"/>
+<text x="883.5" y="617" font-size="13.5" font-weight="600" fill="#134E4A" text-anchor="middle">Trust</text>
+<path d="M350 274 V304" stroke="#475569" stroke-width="2.5" fill="none" marker-end="url(#dn)"/>
+<text x="362" y="288.0" font-size="13.5" fill="#334155">Strategic objectives</text>
+<text x="362" y="305.0" font-size="13.5" fill="#334155">and value targets</text>
+<path d="M350 464 V494" stroke="#475569" stroke-width="2.5" fill="none" marker-end="url(#dn)"/>
+<text x="362" y="478.0" font-size="13.5" fill="#334155">Decisions proposed</text>
+<text x="362" y="495.0" font-size="13.5" fill="#334155">for autonomous action</text>
+<path d="M850 496 V466" stroke="#0D9488" stroke-width="2.5" fill="none" marker-end="url(#up)"/>
+<text x="838" y="478.0" font-size="13.5" fill="#0F766E" text-anchor="end">Audited outcomes</text>
+<text x="838" y="495.0" font-size="13.5" fill="#0F766E" text-anchor="end">and trust signals</text>
+<path d="M850 306 V276" stroke="#0D9488" stroke-width="2.5" fill="none" marker-end="url(#up)"/>
+<text x="838" y="288.0" font-size="13.5" fill="#0F766E" text-anchor="end">Realized value</text>
+<text x="838" y="305.0" font-size="13.5" fill="#0F766E" text-anchor="end">for each decision</text>
+<text x="100" y="200" font-size="14" font-weight="700" fill="#64748B" text-anchor="middle">STRATEGY</text>
+<text x="100" y="390" font-size="14" font-weight="700" fill="#64748B" text-anchor="middle">DECISIONS</text>
+<text x="100" y="580" font-size="14" font-weight="700" fill="#64748B" text-anchor="middle">ACTIONS</text>
+<text x="1100" y="192" font-size="13" fill="#64748B" text-anchor="middle">ASI Conference</text><text x="1100" y="210" font-size="13" fill="#64748B" text-anchor="middle">2026</text>
+<text x="1100" y="382" font-size="13" fill="#64748B" text-anchor="middle">IEEE, IJARCS</text><text x="1100" y="400" font-size="13" fill="#64748B" text-anchor="middle">2025</text>
+<text x="1100" y="572" font-size="13" fill="#64748B" text-anchor="middle">Forbes</text><text x="1100" y="590" font-size="13" fill="#64748B" text-anchor="middle">2026</text>
+<text x="40" y="684" font-size="13" fill="#94A3B8">DICE, G.C.A.T. and AI-EA-VRF by Hemant Soni · hemantsoni2015.github.io/DICE-Framework</text>
+</svg>
