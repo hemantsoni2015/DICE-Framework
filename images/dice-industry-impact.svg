@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">DICE framework: one framework applied across five industries</title>
+<desc id="d">Fragmented point solutions lose context at every handoff. The DICE framework by Hemant Soni connects data integration, decisioning, execution and measurement in one loop built on four intelligence pillars, and the same framework is applied in mobile telecommunications, cable and broadband, consumer technology, enterprise CRM and enterprise AI platforms.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker><marker id="arT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0D9488"/></marker><marker id="arI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4338CA"/></marker></defs>
+<rect width="1200" height="820" fill="#FFFFFF"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#0F172A">One framework, five industries</text>
+<text x="40" y="82" font-size="16" fill="#475569">DICE replaces stage-by-stage handoffs with one measurable loop, and the same framework transfers across industries unchanged.</text>
+<text x="40" y="128" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748B">BEFORE: POINT SOLUTIONS</text>
+<text x="430" y="128" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748B">DICE: ONE CONTINUOUS LOOP</text>
+<text x="830" y="128" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748B">APPLIED ACROSS INDUSTRIES</text>
+<rect x="40" y="150" width="300" height="74" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="60" y="181" font-size="17" font-weight="600" fill="#334155">Customer data platform</text>
+<text x="60" y="205" font-size="14.5" fill="#64748B">Unifies data, but does not act</text>
+<line x1="190" y1="228" x2="190" y2="246" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="204" y="243" font-size="13" font-style="italic" fill="#B91C1C">context lost</text>
+<rect x="40" y="250" width="300" height="74" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="60" y="281" font-size="17" font-weight="600" fill="#334155">Campaign suite</text>
+<text x="60" y="305" font-size="14.5" fill="#64748B">Executes on fragmented data</text>
+<line x1="190" y1="328" x2="190" y2="346" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="204" y="343" font-size="13" font-style="italic" fill="#B91C1C">context lost</text>
+<rect x="40" y="350" width="300" height="74" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="60" y="381" font-size="17" font-weight="600" fill="#334155">Next-best-action tool</text>
+<text x="60" y="405" font-size="14.5" fill="#64748B">Optimizes one step in isolation</text>
+<line x1="190" y1="428" x2="190" y2="446" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="204" y="443" font-size="13" font-style="italic" fill="#B91C1C">context lost</text>
+<rect x="40" y="450" width="300" height="74" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="60" y="481" font-size="17" font-weight="600" fill="#334155">Attribution model</text>
+<text x="60" y="505" font-size="14.5" fill="#64748B">Explains results after the fact</text>
+<rect x="40" y="552" width="300" height="70" rx="10" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.5"/>
+<text x="60" y="581" font-size="15" font-weight="600" fill="#991B1B">Each tool optimizes its own step.</text>
+<text x="60" y="604" font-size="15" fill="#991B1B">No line from decision to outcome.</text>
+<circle cx="600" cy="410" r="186" fill="#EEF2FF"/>
+<path d="M560.4 288.3 A128 128 0 0 1 639.6 288.3" fill="none" stroke="#4338CA" stroke-width="3" marker-end="url(#arI)"/>
+<path d="M721.7 370.4 A128 128 0 0 1 721.7 449.6" fill="none" stroke="#4338CA" stroke-width="3" marker-end="url(#arI)"/>
+<path d="M639.6 531.7 A128 128 0 0 1 560.4 531.7" fill="none" stroke="#4338CA" stroke-width="3" marker-end="url(#arI)"/>
+<path d="M478.3 449.6 A128 128 0 0 1 478.3 370.4" fill="none" stroke="#4338CA" stroke-width="3" marker-end="url(#arI)"/>
+<rect x="449.5" y="298.5" width="120" height="42" rx="21" fill="#4338CA"/>
+<text x="509.5" y="325.5" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Integrate</text>
+<rect x="630.5" y="298.5" width="120" height="42" rx="21" fill="#4338CA"/>
+<text x="690.5" y="325.5" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Decide</text>
+<rect x="630.5" y="479.5" width="120" height="42" rx="21" fill="#4338CA"/>
+<text x="690.5" y="506.5" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Execute</text>
+<rect x="449.5" y="479.5" width="120" height="42" rx="21" fill="#4338CA"/>
+<text x="509.5" y="506.5" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Measure</text>
+<text x="600" y="404" font-size="40" font-weight="800" fill="#1E1B4B" text-anchor="middle">DICE</text>
+<text x="600" y="430" font-size="13.5" fill="#3730A3" text-anchor="middle">Data-Integrated</text>
+<text x="600" y="447" font-size="13.5" fill="#3730A3" text-anchor="middle">Campaign Engagement</text>
+<path d="M352 410 H408" stroke="#475569" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+<text x="383.0" y="400" font-size="13.5" fill="#475569" text-anchor="middle">replaced by</text>
+<text x="600" y="650" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748B" text-anchor="middle">FOUR INTELLIGENCE PILLARS</text>
+<rect x="402" y="666" width="196" height="36" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text x="500" y="689" font-size="14" font-weight="600" fill="#312E81" text-anchor="middle">Customer Intelligence</text>
+<rect x="602" y="666" width="196" height="36" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text x="700" y="689" font-size="14" font-weight="600" fill="#312E81" text-anchor="middle">Competitive Intelligence</text>
+<rect x="402" y="712" width="196" height="36" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text x="500" y="735" font-size="14" font-weight="600" fill="#312E81" text-anchor="middle">Market Signals</text>
+<rect x="602" y="712" width="196" height="36" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+<text x="700" y="735" font-size="14" font-weight="600" fill="#312E81" text-anchor="middle">Augmented Criteria</text>
+<rect x="830" y="150" width="330" height="84" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.5"/>
+<text x="850" y="180" font-size="17" font-weight="700" fill="#134E4A">Mobile telecommunications</text>
+<text x="850" y="203" font-size="14.5" fill="#115E59">Faster offers, campaigns linked</text>
+<text x="850" y="222" font-size="14.5" fill="#115E59">to order-to-cash</text>
+<path d="M786 410 C 816 410, 790 192, 824 192" stroke="#0D9488" stroke-width="2" fill="none" marker-end="url(#arT)"/>
+<rect x="830" y="254" width="330" height="84" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.5"/>
+<text x="850" y="284" font-size="17" font-weight="700" fill="#134E4A">Cable and broadband</text>
+<text x="850" y="307" font-size="14.5" fill="#115E59">Real-time decisions inside</text>
+<text x="850" y="326" font-size="14.5" fill="#115E59">the care agent's desktop</text>
+<path d="M786 410 C 816 410, 790 296, 824 296" stroke="#0D9488" stroke-width="2" fill="none" marker-end="url(#arT)"/>
+<rect x="830" y="358" width="330" height="84" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.5"/>
+<text x="850" y="388" font-size="17" font-weight="700" fill="#134E4A">Consumer technology</text>
+<text x="850" y="411" font-size="14.5" fill="#115E59">One cycle across stores,</text>
+<text x="850" y="430" font-size="14.5" fill="#115E59">marketplaces and partners</text>
+<path d="M786 410 C 816 410, 790 400, 824 400" stroke="#0D9488" stroke-width="2" fill="none" marker-end="url(#arT)"/>
+<rect x="830" y="462" width="330" height="84" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.5"/>
+<text x="850" y="492" font-size="17" font-weight="700" fill="#134E4A">Enterprise CRM</text>
+<text x="850" y="515" font-size="14.5" fill="#115E59">Traceable line from business</text>
+<text x="850" y="534" font-size="14.5" fill="#115E59">objective to activation</text>
+<path d="M786 410 C 816 410, 790 504, 824 504" stroke="#0D9488" stroke-width="2" fill="none" marker-end="url(#arT)"/>
+<rect x="830" y="566" width="330" height="84" rx="10" fill="#F0FDFA" stroke="#14B8A6" stroke-width="1.5"/>
+<text x="850" y="596" font-size="17" font-weight="700" fill="#134E4A">Enterprise AI platforms</text>
+<text x="850" y="619" font-size="14.5" fill="#115E59">Reference model for</text>
+<text x="850" y="638" font-size="14.5" fill="#115E59">closed-loop orchestration</text>
+<path d="M786 410 C 816 410, 790 608, 824 608" stroke="#0D9488" stroke-width="2" fill="none" marker-end="url(#arT)"/>
+<text x="40" y="800" font-size="13" fill="#94A3B8">DICE framework by Hemant Soni · hemantsoni2015.github.io/DICE-Framework · Apache License 2.0</text>
+</svg>
