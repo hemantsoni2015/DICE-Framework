@@ -1,14 +1,30 @@
-title: "DICE Framework | Data-Integrated Campaign Engagement"
+title: "Hemant Soni"
 description: "DICE (Data-Integrated Campaign Engagement) is a framework created by Hemant Soni that connects fragmented customer data to AI-driven campaign decisions and measurable business outcomes in telecom."
-author: Hemant Soni
+author:
+  name: Hemant Soni
+  url: "https://hemantsoni.net/"
 url: "https://hemantsoni2015.github.io"
 baseurl: "/DICE-Framework"
-lang: en_US
+lang: en-US
 theme: jekyll-theme-minimal
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+twitter:
+  card: summary_large_image
 social:
   name: Hemant Soni
+  links:
+    - "https://hemantsoni.net/"
+    - "https://www.linkedin.com/in/hemantsoniatlanta/"
+    - "https://orcid.org/0009-0001-1874-6930"
+    - "https://github.com/hemantsoni2015"
+    - "https://techstrong.ai/author/hemant-soni/"
+    - "https://www.thinkers360.com/tl/profiles/view/31553"
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /dice-framework.jpg
 webmaster_verifications:
   google: "fc2kmoPIjg7XpO3Gjh2X4_kcgyhyYomDg-U0nI_b1co"

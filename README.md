@@ -6,6 +6,30 @@
 
 > **Note:** This DICE framework (Data-Integrated Campaign Engagement, by Hemant Soni) is distinct from the DICE project-evaluation framework (Duration, Integrity, Commitment, Effort) developed at Boston Consulting Group.
 
+## At a Glance
+
+| Area | Details |
+|---|---|
+| **Originator** | Hemant Soni, sole creator of the DICE framework, first published in 2025 |
+| **Peer review** | IEEE conference paper (ETCOM 2025, [IEEE Xplore 11436772](https://ieeexplore.ieee.org/document/11436772)) and journal article (IJARCS Vol. 16, No. 5, 2025, [DOI 10.26483/ijarcs.v16i5.7332](https://doi.org/10.26483/ijarcs.v16i5.7332)) |
+| **Intellectual property** | Germany: utility model No. 20 2026 103 260 (granted). India: patent application No. 202511129707 (published, pending). United States: trademark application (pending) |
+| **Independent use** | Applied in five industries, including by organizations with no affiliation to the author (see [One Framework, Five Industries](#one-framework-five-industries)) |
+| **Recognition** | Keynote at the 2nd International Conference on Sustainable Computing and Intelligent Systems (SCIS 2025); Forbes Technology Council article (July 2026); Change Makers interview, Innovation Cell, Ministry of Education, Government of India (2025) |
+| **Open access** | Published equations and an Apache 2.0 reference implementation in this repository |
+
+### Origin and Timeline
+
+| Date | Milestone |
+|---|---|
+| Sep 2025 | Journal article published: "The DICE Framework: Data-Integrated Campaign Engagement Architecture for Order-to-Cash Optimization" (IJARCS) |
+| Sep 2025 | Change Makers interview on DICE, Innovation Cell, Ministry of Education, Government of India |
+| Oct 2025 | Presented at ICETIMER 2025 |
+| Nov 2025 | Presented at ETCOM 2025 and published in IEEE Xplore |
+| Dec 2025 | Patent application filed in India (published January 2026) |
+| Jun 2026 | Utility model filed and granted in Germany |
+| Jul 2026 | Forbes Technology Council article: "From Campaign Data to Customer Intelligence" |
+| Dec 2026 | Open-source reference implementation released |
+
 ![DICE Framework: Data-Integrated Campaign Engagement, transforming telecom customer experience through AI-driven intelligence](dice-framework.jpg)
 
 ## Why DICE
@@ -69,6 +93,50 @@ Organizations that master DICE gain sustainable advantages in increasingly commo
 
 As AI capabilities advance and customer expectations evolve, organizations that master data-integrated campaign engagement will turn customer relationships into competitive advantage and market intelligence into profitable, long-term growth.
 
+## One Framework, Five Industries
+
+Across industries, customer engagement breaks down for the same reason: data, decisions, execution and measurement live in separate systems, and each tool optimizes only its own step. DICE replaces that chain of handoffs with one continuous, measurable loop. The same framework, without being redesigned, has been applied to five different industry problems.
+
+![DICE framework applied across five industries: point solutions lose context at every handoff, while DICE connects integration, decisioning, execution and measurement in one loop](images/dice-industry-impact.svg)
+
+### Mobile telecommunications
+- **The problem:** Campaign response had stalled, new offers took weeks to reach market while competitors moved in days, and customers were lost in the gap between accepting an offer and having their service activated.
+- **What DICE changed:** Customer, competitive, market and behavioral intelligence are optimized together, and campaigns connect directly to fulfillment and billing in the order-to-cash process.
+- **Why practitioners chose it:** Compared with commercial campaign suites and telecom platforms, DICE was the approach that unified all four intelligence sources in one optimization and linked engagement to revenue realization. Its convergence property produced stable recommendations, where earlier machine learning systems had drifted toward ever more aggressive discounts.
+- **Stage:** Deployed in production across operator markets.
+
+### Cable and broadband
+- **The problem:** Retention and service decisions were made during live customer interactions without a unified view of the customer.
+- **What DICE changed:** DICE forms the foundation of an AI decisioning application embedded in the care agent's desktop, bringing integrated intelligence into each interaction.
+- **Why it matters:** The decision happens while the customer is still in the conversation, which is where retention is won or lost.
+- **Stage:** In production in care and retention decisioning.
+
+### Consumer technology and devices
+- **The problem:** Customer and marketing data from branded stores, online marketplaces, retail partners, distribution and direct channels sat in disconnected systems. Customer data platforms unified data but did not drive action, attribution looked backward, and campaign and next-best-action tools optimized execution on top of fragmented data.
+- **What DICE changed:** One continuous cycle evaluates data, decision, execution and outcome together. Generative AI lets teams question campaign data in plain language, and agentic AI connects scattered data sources in the background.
+- **Why practitioners chose it:** It ties each decision to the outcome it produced, improves with every cycle, and runs across the existing technology landscape without large new platform purchases.
+- **Stage:** Adopted in marketing operations after a controlled pilot.
+
+### Enterprise CRM and solution design
+- **The problem:** In conventional enterprise stacks, data preparation, segmentation, scoring and execution sit in different systems, and the line from business objective to activated outcome is lost at every handoff.
+- **What DICE changed:** DICE turned data inputs, objectives and decision factors into one coherent solution design with testable success criteria, keeping an auditable line from objective to activation.
+- **Why practitioners chose it:** It held its logic end to end, transferred out of telecommunications without redesign, and produced traceable artifacts that could be defended to a client.
+- **Stage:** Applied at the strategy and solution-design stage of a competitive enterprise engagement.
+
+### Enterprise AI platforms
+- **The problem:** AI orchestration platforms need a model for real-time, closed-loop decisioning rather than tool-by-tool campaign management.
+- **What DICE changed:** DICE serves as a reference model that unifies data integration, cognitive decisioning and campaign orchestration.
+- **Why practitioners chose it:** It describes an intelligence-driven execution layer that current campaign systems lack.
+- **Stage:** Referenced in architecture and design reviews.
+
+## What DICE Changes for the Industry
+
+- **From handoffs to one loop.** Integration, decisioning, execution and measurement run as one cycle instead of four tools passing partial context.
+- **From reporting to accountability.** Every decision is tied to the outcome it produced, so results can be traced and the next cycle improves.
+- **From replacement to integration.** DICE works across an organization's existing systems rather than requiring a new platform.
+- **From unstable models to predictable behavior.** The DICE Operator's convergence condition keeps recommendations stable as market conditions shift.
+- **From one industry to many.** The same four pillars and the same loop apply in telecommunications, broadband, consumer technology, enterprise software and AI platforms.
+
 ## Mathematical Model
 
 DICE formulates customer interaction as a multi-objective optimization that maximizes engagement while minimizing churn and cost. The core equations, as published in the IEEE paper below:
@@ -120,6 +188,26 @@ R = dice.campaign_response_rate(E)
 ```
 
 The quickstart runs on synthetic data. It demonstrates the method and makes no claim about real-world results.
+
+## Frequently Asked Questions
+
+### What is the DICE framework?
+The DICE (Data-Integrated Campaign Engagement) framework is an AI-driven architecture for customer engagement in telecommunications. It integrates four intelligence components, Customer Intelligence, Competitive Intelligence, Market Signals and Augmented Criteria, into one decisioning layer that optimizes engagement while controlling churn and cost.
+
+### Who created the DICE framework?
+Hemant Soni, an AI Platform Architect in the telecom, media and technology sector based in Atlanta, Georgia, created the DICE framework. He published it in a peer-reviewed IEEE conference paper (ETCOM 2025) and in the International Journal of Advanced Research in Computer Science (2025).
+
+### What are the four components of DICE?
+Customer Intelligence (demographics, usage and behavior), Competitive Intelligence (competitor offers and pricing position), Market Signals (regulatory, technology and demand trends) and Augmented Criteria (psychographics, intent, geography and channel preference).
+
+### What is the DICE Operator?
+The DICE Operator maps a customer's state to an engagement state under market conditions, competitive signals and augmented criteria. When the operator is a contraction, repeated application converges to a unique engagement state. See [docs/MODEL.md](docs/MODEL.md).
+
+### Is this the same as the BCG DICE framework?
+No. The DICE framework by Boston Consulting Group (Duration, Integrity, Commitment, Effort) evaluates change projects. Hemant Soni's DICE framework (Data-Integrated Campaign Engagement) is an AI architecture for customer engagement and campaign decisioning.
+
+### How is DICE related to G.C.A.T.?
+DICE decides what to offer, to whom and when. G.C.A.T. (Governance, Control, Auditability, Trust), also by Hemant Soni, governs whether an AI agent may act on that decision on its own, with every action bounded and recorded.
 
 ## Publications
 
