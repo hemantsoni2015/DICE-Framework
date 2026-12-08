@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dice-framework"
+version = "1.0.0"
+description = "Reference implementation of the DICE (Data-Integrated Campaign Engagement) framework by Hemant Soni"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Hemant Soni"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+keywords = ["DICE framework", "Data-Integrated Campaign Engagement", "telecom AI", "campaign optimization", "customer engagement"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://hemantsoni2015.github.io/DICE-Framework/"
+Repository = "https://github.com/hemantsoni2015/DICE-Framework"
+
+[tool.setuptools]
+packages = ["dice"]

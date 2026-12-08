@@ -4,6 +4,8 @@
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
+> **Note:** This DICE framework (Data-Integrated Campaign Engagement, by Hemant Soni) is distinct from the DICE project-evaluation framework (Duration, Integrity, Commitment, Effort) developed at Boston Consulting Group.
+
 ![DICE Framework: Data-Integrated Campaign Engagement, transforming telecom customer experience through AI-driven intelligence](dice-framework.jpg)
 
 ## Why DICE
@@ -67,10 +69,62 @@ Organizations that master DICE gain sustainable advantages in increasingly commo
 
 As AI capabilities advance and customer expectations evolve, organizations that master data-integrated campaign engagement will turn customer relationships into competitive advantage and market intelligence into profitable, long-term growth.
 
+## Mathematical Model
+
+DICE formulates customer interaction as a multi-objective optimization that maximizes engagement while minimizing churn and cost. The core equations, as published in the IEEE paper below:
+
+**Engagement score** for customer $c$, combining customer intelligence $C_c$, market intelligence $M_c$ and psychographic profile $P_c$:
+
+$$E_c = f\left(\alpha C_c + \beta M_c + \gamma P_c\right)$$
+
+**Campaign response rate**, weighted by customer influence $W_c$:
+
+$$R = \frac{1}{n} \sum_{c=1}^{n} E_c \times W_c$$
+
+**Churn-regularized learning**, penalizing unstable retention signals:
+
+$$\min_{\theta} \; L(E_c, T_c) + \lambda \left\lVert \nabla_{\theta} \chi \right\rVert^2$$
+
+**Unified campaign objective**, balancing engagement, operating cost and churn:
+
+$$\max_{E_c} \; \left(\eta R - \delta C_{op} - \zeta \chi\right)$$
+
+The IJARCS paper adds the **DICE Operator**, which evolves the customer state under market conditions, competitive signals and augmented criteria, $dC/dt = f(C, M, S, A)$, and converges to a unique engagement state when the operator is a contraction. The full derivation, symbol definitions and the mapping from each equation to code are in [docs/MODEL.md](docs/MODEL.md).
+
+## Reference Implementation (Python)
+
+The [`dice`](dice) package implements the published equations in plain NumPy:
+
+| Module | Implements |
+|---|---|
+| `dice/scoring.py` | Engagement score, campaign response rate, churn proxy, campaign objective |
+| `dice/training.py` | Churn-regularized model fitting with an analytic penalty gradient |
+| `dice/operator.py` | The DICE Operator and fixed-point solver with a Lipschitz check |
+| `dice/valuation.py` | Customer lifetime value, TAM, SAM and SOM |
+
+```bash
+git clone https://github.com/hemantsoni2015/DICE-Framework.git
+cd DICE-Framework
+pip install -e ".[test]"
+python examples/quickstart.py
+pytest
+```
+
+```python
+import dice
+
+x = dice.PillarFeatures(customer=C, competitive=S, market=M, augmented=A)
+model = dice.fit(x, responses, churn_risk, lam=1.0)
+E = dice.engagement_scores(x, model.weights)
+R = dice.campaign_response_rate(E)
+```
+
+The quickstart runs on synthetic data. It demonstrates the method and makes no claim about real-world results.
+
 ## Publications
 
 - Soni, H. "Cognitive Campaigns in Telecom: Intelligent Interactions via Data Integrated Campaign Engagement Framework for AI-Driven Customer Experience." *International Conference on Emerging Trends in Computing and Communication (ETCOM 2025)*, IEEE. [IEEE Xplore](https://ieeexplore.ieee.org/document/11436772)
-- Soni, H. Peer-reviewed paper on the DICE framework. *International Journal of Advanced Research in Computer Science (IJARCS)*, Vol. 16, Issue 5, 2025.
+- Soni, H. "The DICE Framework: Data-Integrated Campaign Engagement Architecture for Order-to-Cash Optimization." *International Journal of Advanced Research in Computer Science (IJARCS)*, Vol. 16, Issue 5, 2025. [DOI 10.26483/ijarcs.v16i5.7332](https://doi.org/10.26483/ijarcs.v16i5.7332)
 - Soni, H. "From Campaign Data to Customer Intelligence." *Forbes Technology Council*, July 16, 2026. [Forbes](https://www.forbes.com/councils/forbestechcouncil/2026/07/16/from-campaign-data-to-customer-intelligence/)
 - Soni, H. Keynote: "Cognitive Campaigns in Telecom: Intelligent Interactions via Data Integrated Campaign Engagement Framework (DICE) for AI-Driven Customer Experience." *2nd International Conference on Sustainable Computing and Intelligent Systems (SCIS 2025)*, Soft Computing Research Society. [SCRS](https://scrs.in/conference/scis2025/speaker/talk/1886)
 
@@ -86,7 +140,7 @@ Use the **Cite this repository** button on this page, or cite the IEEE paper abo
 
 ## Author
 
-**Hemant Soni** is an AI Platform Architect and Digital Product Delivery Leader in the telecom, media and technology sector, based in Atlanta, Georgia. He is a member of the Forbes Technology Council and author of the *Beyond Connectivity* newsletter.
+**Hemant Soni** ([ORCID 0009-0001-1874-6930](https://orcid.org/0009-0001-1874-6930)) is an AI Platform Architect and Digital Product Delivery Leader in the telecom, media and technology sector, based in Atlanta, Georgia. He is a member of the Forbes Technology Council and author of the *Beyond Connectivity* newsletter.
 
 ## License
 
