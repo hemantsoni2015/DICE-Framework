@@ -21,6 +21,7 @@
 
 | Date | Milestone |
 |---|---|
+| 2022 to 2024 | Concepts developed and refined in enterprise AI decisioning programs, leading to the formal framework |
 | Sep 2025 | Journal article published: "The DICE Framework: Data-Integrated Campaign Engagement Architecture for Order-to-Cash Optimization" (IJARCS) |
 | Sep 2025 | Change Makers interview on DICE, Innovation Cell, Ministry of Education, Government of India |
 | Oct 2025 | Presented at ICETIMER 2025 |
@@ -112,10 +113,10 @@ Across industries, customer engagement breaks down for the same reason: data, de
 - **Stage:** In production in care and retention decisioning.
 
 ### Consumer technology and devices
-- **The problem:** Customer and marketing data from branded stores, online marketplaces, retail partners, distribution and direct channels sat in disconnected systems. Customer data platforms unified data but did not drive action, attribution looked backward, and campaign and next-best-action tools optimized execution on top of fragmented data.
-- **What DICE changed:** One continuous cycle evaluates data, decision, execution and outcome together. Generative AI lets teams question campaign data in plain language, and agentic AI connects scattered data sources in the background.
-- **Why practitioners chose it:** It ties each decision to the outcome it produced, improves with every cycle, and runs across the existing technology landscape without large new platform purchases.
-- **Stage:** Adopted in marketing operations after a controlled pilot.
+- **The problem:** Customer engagement depended on separate CRM, campaign management, personalization and journey orchestration capabilities, each working on its own slice of the customer.
+- **What DICE changed:** DICE brings customer intelligence, AI-driven decisioning, event-driven orchestration, continuous optimization and outcome measurement into one operating model. On a direct-to-consumer commerce platform, it connects customer signals from product discovery and purchase through services and upgrades, so each interaction informs the next best action.
+- **Why practitioners chose it:** Its unified architecture and closed-loop methodology stood out as distinctive compared with traditional customer engagement models.
+- **Stage:** Elements incorporated across selected digital commerce and customer engagement workflows.
 
 ### Enterprise CRM and solution design
 - **The problem:** In conventional enterprise stacks, data preparation, segmentation, scoring and execution sit in different systems, and the line from business objective to activated outcome is lost at every handoff.
@@ -129,11 +130,37 @@ Across industries, customer engagement breaks down for the same reason: data, de
 - **Why practitioners chose it:** It describes an intelligence-driven execution layer that current campaign systems lack.
 - **Stage:** Referenced in architecture and design reviews.
 
+## What Practitioners Say
+
+> "What set DICE apart was that it was not a point solution. … DICE was the only framework that integrated customer intelligence, competitive intelligence, market signals, and behavioral analytics into a unified mathematical optimization system."
+>
+> *Program management director, multinational mobile operator group*
+
+> "Those systems did not have theoretical guarantees of stable behavior. DICE does, and we have seen this stability in operation."
+>
+> *Program management director, multinational mobile operator group*
+
+> "We found the framework's unified architecture and closed-loop methodology to be both distinctive and innovative when compared with traditional customer engagement models."
+>
+> *Managing director, consumer technology company*
+
+> "DICE binds data signals, analytical reasoning, predictive models, and execution workflows into a single applied AI construct."
+>
+> *Director, enterprise CRM and AI platform company*
+
+> "Methodologies rarely draw that kind of unaffiliated adoption unless they solve a problem the field has not solved well, and in my judgment that is what DICE does."
+>
+> *Director, enterprise CRM and AI platform company*
+
+> "Its defining strength is the unification of three capabilities that the industry has historically treated separately: data integration, cognitive decisioning, and campaign orchestration."
+>
+> *Founder and CEO, enterprise AI software company*
+
 ## What DICE Changes for the Industry
 
 - **From handoffs to one loop.** Integration, decisioning, execution and measurement run as one cycle instead of four tools passing partial context.
 - **From reporting to accountability.** Every decision is tied to the outcome it produced, so results can be traced and the next cycle improves.
-- **From replacement to integration.** DICE works across an organization's existing systems rather than requiring a new platform.
+- **From replacement to integration.** DICE is implemented on an organization's existing technology stack rather than requiring a new platform.
 - **From unstable models to predictable behavior.** The DICE Operator's convergence condition keeps recommendations stable as market conditions shift.
 - **From one industry to many.** The same four pillars and the same loop apply in telecommunications, broadband, consumer technology, enterprise software and AI platforms.
 
