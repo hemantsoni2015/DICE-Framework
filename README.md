@@ -281,7 +281,7 @@ Use the **Cite this repository** button on this page, or cite the IEEE paper abo
 
 ## Author
 
-**Hemant Soni** ([ORCID 0009-0001-1874-6930](https://orcid.org/0009-0001-1874-6930)) is an AI Platform Architect and Digital Product Delivery Leader in the telecom, media and technology sector, based in Atlanta, Georgia. He is a member of the Forbes Technology Council and author of the *Beyond Connectivity* newsletter.
+**Hemant Soni** ([ORCID 0009-0001-1874-6930](https://orcid.org/0009-0001-1874-6930)) is an AI Platform Architect and Digital Product Delivery Leader in the telecom, media and technology sector, based in Atlanta, Georgia. He is a member of the Forbes Technology Council and author of the *Architecting Intelligence* newsletter on LinkedIn.
 
 ## License
 
