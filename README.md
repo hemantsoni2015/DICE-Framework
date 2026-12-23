@@ -34,6 +34,7 @@
 | Jul 2026 | Forbes Technology Council article: "From Campaign Data to Customer Intelligence" |
 | Dec 2026 | Companion framework G.C.A.T. published in Forbes Technology Council |
 | Dec 2026 | Open-source reference implementation released |
+| 2027 (planned) | DICE enhancements with G.C.A.T. for governed AI agents and AI-EA-VRF for value realization |
 
 ## Why DICE
 
