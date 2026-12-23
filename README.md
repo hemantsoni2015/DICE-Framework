@@ -6,7 +6,7 @@
 
 > **Note:** This DICE framework (Data-Integrated Campaign Engagement, by Hemant Soni) is distinct from the DICE project-evaluation framework (Duration, Integrity, Commitment, Effort) developed at Boston Consulting Group.
 
-![How DICE works: Customer Intelligence, Competitive Intelligence, Market Signals and Augmented Criteria flow into DICE, which decides what to offer, to whom and when, and the measured customer response returns to improve the next decision](images/dice-how-it-works-animated.svg)
+![How DICE works: four intelligence sources flow into DICE, which directs AI agents that create promotions and decides the next best action; campaigns, offers and promotions are assessed in real time, results return to DICE, and leadership gets a live view](images/dice-how-it-works-animated.svg)
 
 ## At a Glance
 
