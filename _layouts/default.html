@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% include head-custom.html %}
+<style>
+:root{--ink:#1f2a37;--soft:#55606e;--line:#dfe4ea;--link:#1b66a5;--tint:#f4f7fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;font:16px/1.65 "Noto Sans","Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.page{max-width:1480px;margin:0 auto;padding:40px 32px;display:grid;grid-template-columns:230px minmax(0,1fr) 250px;gap:56px;align-items:start}
+.left,.right{position:sticky;top:32px;max-height:calc(100vh - 64px);overflow-y:auto;font-size:14px;line-height:1.5}
+.name{font-size:21px;font-weight:700;color:var(--ink);display:block}
+.role{color:var(--soft);margin:4px 0 20px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{display:block;padding:5px 0 5px 12px;border-left:2px solid var(--line);color:var(--soft)}
+.toc a:hover{color:var(--link);text-decoration:none}
+.toc a.on{color:var(--link);border-color:var(--link);font-weight:600}
+.toc summary{display:none}
+.right h2{font-size:14px;margin:0 0 8px;color:var(--ink)}
+.right section{padding:0 0 18px;margin:0 0 18px;border-bottom:1px solid var(--line)}
+.right section:last-child{border:0}
+.right ul{list-style:none;margin:0;padding:0}.right li{margin:0 0 9px}
+.right span{display:block;color:var(--soft);font-size:13px}
+main{min-width:0}
+main h1{font-size:34px;line-height:1.2;margin:0 0 18px;letter-spacing:-.01em}
+main h2{font-size:25px;line-height:1.3;margin:52px 0 14px;padding-top:22px;border-top:1px solid var(--line)}
+main h3{font-size:18px;margin:28px 0 8px}
+main p,main li{max-width:78ch}
+main img{max-width:100%;height:auto}
+.pause{display:block;margin:4px 0 0;padding:6px 12px;font:inherit;font-size:13px;color:var(--link);background:#fff;border:1px solid var(--line);border-radius:6px;cursor:pointer}.pause:hover{background:var(--tint)}.pause:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.pause{display:none}}
+main table{width:100%;border-collapse:collapse;font-size:15px;margin:16px 0;display:block;overflow-x:auto}
+main thead,main tbody{width:100%}
+main th,main td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}
+main th{color:var(--ink)}
+main blockquote{margin:18px 0;padding:14px 18px;background:var(--tint);color:var(--soft)}
+main blockquote p{margin:0 0 6px}main blockquote p:last-child{margin:0}
+main pre{background:var(--tint);padding:16px;overflow-x:auto;font-size:14px;line-height:1.5}
+main code{font-family:Consolas,Menlo,monospace;font-size:.92em}
+mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden}
+@media(max-width:1180px){.page{grid-template-columns:210px minmax(0,1fr);gap:40px}.right{grid-column:2;position:static;max-height:none;border-top:1px solid var(--line);padding-top:24px}}
+@media(max-width:800px){.page{display:block;padding:24px 18px}.left,.right{position:static;max-height:none}.toc summary{display:list-item;padding:10px 0;font-weight:600;cursor:pointer}.left{margin-bottom:28px}.toc a{padding:9px 0 9px 12px}main h1{font-size:28px}main h2{font-size:22px}.right{margin-top:36px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.left,.right{display:none}.page{display:block}}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="left">
+  <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <p class="role">AI Platform Architect, creator of the DICE framework</p>
+  <details class="toc" open><summary>On this page</summary><nav aria-label="On this page"><ol id="toc"></ol></nav></details>
+</header>
+<main id="content">
+{{ content }}
+</main>
+<aside class="right" aria-label="Key links">
+  <section><h2>Read the research</h2><ul>
+    <li><a href="https://ieeexplore.ieee.org/document/11436772">IEEE Xplore paper</a><span>ETCOM 2025</span></li>
+    <li><a href="https://doi.org/10.26483/ijarcs.v16i5.7332">IJARCS journal article</a><span>Vol. 16, No. 5, 2025</span></li>
+    <li><a href="https://www.forbes.com/councils/forbestechcouncil/2026/07/16/from-campaign-data-to-customer-intelligence/">Forbes Technology Council</a><span>July 2026</span></li>
+  </ul></section>
+  <section><h2>Watch and listen</h2><ul>
+    <li><a href="https://scrs.in/conference/scis2025/speaker/talk/1886">SCIS 2025 keynote</a></li>
+    <li><a href="https://www.youtube.com/watch?v=J2jOIcUiePY">Change Makers interview</a></li>
+    <li><a href="https://podcast.stateofstreaming.com/hemant-soni-ai-retention/">State of Streaming podcast</a></li>
+  </ul></section>
+  <section><h2>Use DICE</h2><ul>
+    <li><a href="https://github.com/hemantsoni2015/DICE-Framework">Code on GitHub</a><span>Apache License 2.0</span></li>
+    <li><a href="{{ '/docs/MODEL.html' | relative_url }}">Mathematical model</a></li>
+    <li><a href="{{ '/#how-to-cite' | relative_url }}">How to cite</a></li>
+  </ul></section>
+  <section><h2>Connect</h2><ul>
+    <li><a href="https://hemantsoni2015.github.io/">Profile</a></li>
+    <li><a href="https://www.linkedin.com/in/hemantsoniatlanta/">LinkedIn</a></li>
+    <li><a href="https://orcid.org/0009-0001-1874-6930">ORCID</a></li>
+  </ul></section>
+</aside>
+</div>
+<script>
+(function(){
+  var toc=document.getElementById('toc'),hs=[].slice.call(document.querySelectorAll('#content h2[id]')),links=[];
+  hs.forEach(function(h){var li=document.createElement('li'),a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;li.appendChild(a);toc.appendChild(li);links.push(a);});
+  if(window.matchMedia('(max-width:800px)').matches)document.querySelector('.toc').removeAttribute('open');
+  function mark(){var c=-1;hs.forEach(function(h,i){if(h.getBoundingClientRect().top<140)c=i;});links.forEach(function(a,i){a.classList.toggle('on',i===c);});}
+  [].forEach.call(document.querySelectorAll('#content img[alt]'),function(im){
+    if(!/-animated\.svg|data-anim/.test(im.getAttribute('src')+(im.hasAttribute('data-anim')?'data-anim':'')))return;
+    var src=im.getAttribute('src'),b=document.createElement('button');b.type='button';b.className='pause';b.textContent='Pause motion';
+    b.onclick=function(){var off=b.textContent==='Pause motion';im.src=off?src+'#still':src;b.textContent=off?'Play motion':'Pause motion';};
+    im.insertAdjacentElement('afterend',b);
+  });
+  addEventListener('scroll',mark,{passive:true});mark();
+})();
+</script>
+</body>
+</html>
