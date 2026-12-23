@@ -257,6 +257,14 @@ No. The DICE framework by Boston Consulting Group (Duration, Integrity, Commitme
 ### How is DICE related to G.C.A.T.?
 DICE decides what to offer, to whom and when. G.C.A.T. (Governance, Control, Auditability, Trust), also by Hemant Soni, governs whether an AI agent may act on that decision on its own, with every action bounded and recorded.
 
+## DICE on Stage and On Air
+
+- [SCIS 2025 keynote](https://scrs.in/conference/scis2025/speaker/talk/1886): Introduced DICE to an international research audience.
+- [ETCOM 2025, IEEE](https://ieeexplore.ieee.org/document/11436772): Presented the peer-reviewed DICE paper on cognitive campaigns in telecom.
+- [Change Makers interview](https://www.youtube.com/watch?v=J2jOIcUiePY): Discussed DICE with the Innovation Cell, Ministry of Education, Government of India.
+- [State of Streaming podcast](https://podcast.stateofstreaming.com/hemant-soni-ai-retention/): Discussed DICE and how telecom-grade AI personalization can solve streaming retention.
+- University talks: Shared DICE at the University of Georgia Institute for Artificial Intelligence, the Kennesaw State University ISENG Speaker Series and Georgia State University.
+
 ## Publications
 
 - Soni, H. "Cognitive Campaigns in Telecom: Intelligent Interactions via Data Integrated Campaign Engagement Framework for AI-Driven Customer Experience." *International Conference on Emerging Trends in Computing and Communication (ETCOM 2025)*, IEEE. [IEEE Xplore](https://ieeexplore.ieee.org/document/11436772)
