@@ -6,6 +6,8 @@
 
 > **Note:** This DICE framework (Data-Integrated Campaign Engagement, by Hemant Soni) is distinct from the DICE project-evaluation framework (Duration, Integrity, Commitment, Effort) developed at Boston Consulting Group.
 
+![How DICE works: Customer Intelligence, Competitive Intelligence, Market Signals and Augmented Criteria flow into DICE, which decides what to offer, to whom and when, and the measured customer response returns to improve the next decision](images/dice-how-it-works-animated.svg)
+
 ## At a Glance
 
 | Area | Details |
@@ -32,8 +34,6 @@
 | Jul 2026 | Forbes Technology Council article: "From Campaign Data to Customer Intelligence" |
 | Dec 2026 | Companion framework G.C.A.T. published in Forbes Technology Council |
 | Dec 2026 | Open-source reference implementation released |
-
-![DICE Framework: Data-Integrated Campaign Engagement, transforming telecom customer experience through AI-driven intelligence](dice-framework.jpg)
 
 ## Why DICE
 
@@ -100,7 +100,7 @@ As AI capabilities advance and customer expectations evolve, organizations that 
 
 Across industries, customer engagement breaks down for the same reason: data, decisions, execution and measurement live in separate systems, and each tool optimizes only its own step. DICE replaces that chain of handoffs with one continuous, measurable loop. The same framework, without being redesigned, has been applied to five different industry problems.
 
-![DICE framework applied across five industries: point solutions lose context at every handoff, while DICE connects integration, decisioning, execution and measurement in one loop](images/dice-industry-impact.svg)
+![DICE framework applied across five industries: point solutions lose context at every handoff, while DICE connects integration, decisioning, execution and measurement in one loop](images/dice-industry-impact-animated.svg)
 
 ### Mobile telecommunications
 - **The problem:** Campaign response had stalled, new offers took weeks to reach market while competitors moved in days, and customers were lost in the gap between accepting an offer and having their service activated.
@@ -170,7 +170,7 @@ Across industries, customer engagement breaks down for the same reason: data, de
 
 DICE answers what an enterprise should do for each customer. Two companion frameworks by Hemant Soni extend it in both directions: **G.C.A.T.** governs whether AI agents may act on DICE decisions on their own, and **AI-EA-VRF** connects those decisions to enterprise strategy and to the value they actually realize. Together they form one path from strategy to each accountable, autonomous customer action.
 
-![The future of DICE: AI-EA-VRF sets strategic objectives and measures realized value, DICE decides what to offer, to whom and when, and G.C.A.T. governs whether AI agents may act on those decisions on their own](images/dice-future-stack.svg)
+![The future of DICE: AI-EA-VRF sets strategic objectives and measures realized value, DICE decides what to offer, to whom and when, and G.C.A.T. governs whether AI agents may act on those decisions on their own](images/dice-future-stack-animated.svg)
 
 | Layer | Framework | Question it answers | Components |
 |---|---|---|---|

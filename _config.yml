@@ -25,6 +25,6 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /dice-framework.jpg
+      image: /images/dice-framework-share.png
 webmaster_verifications:
   google: "fc2kmoPIjg7XpO3Gjh2X4_kcgyhyYomDg-U0nI_b1co"
