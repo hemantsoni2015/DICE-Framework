@@ -263,7 +263,6 @@ DICE decides what to offer, to whom and when. G.C.A.T. (Governance, Control, Aud
 - [ETCOM 2025, IEEE](https://ieeexplore.ieee.org/document/11436772): Presented the peer-reviewed DICE paper on cognitive campaigns in telecom.
 - [Change Makers interview](https://www.youtube.com/watch?v=J2jOIcUiePY): Discussed DICE with the Innovation Cell, Ministry of Education, Government of India.
 - [State of Streaming podcast](https://podcast.stateofstreaming.com/hemant-soni-ai-retention/): Discussed DICE and how telecom-grade AI personalization can solve streaming retention.
-- University talks: Shared DICE at the University of Georgia Institute for Artificial Intelligence, the Kennesaw State University ISENG Speaker Series and Georgia State University.
 
 ## Publications
 
